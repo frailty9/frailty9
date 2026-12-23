@@ -9,7 +9,7 @@
   </p>
 </div>
 
-## 代表作
+## 做过的一些项目
 
 ### [FrameGen](https://github.com/frailty9/FrameGen) · Java 代码生成器
 
@@ -17,12 +17,9 @@
 
 [![FrameGen 的 MyBatis-Plus Spring Starter 在 Maven Central 上的版本](https://img.shields.io/maven-central/v/io.github.frailty9/framegen-spring-starter-mybatis-plus?label=Maven%20Central&logo=apachemaven&logoColor=white&style=flat-square&color=2147c9&labelColor=475569)](https://central.sonatype.com/artifact/io.github.frailty9/framegen-spring-starter-mybatis-plus)
 
-### [ForgeBot](https://github.com/frailty9/ForgeBot) 和 [portfolio-agent](https://github.com/frailty9/portfolio-agent) · 两种 Agent 运行方式
+### [ForgeBot](https://github.com/frailty9/ForgeBot) · 群组 AI 助手
 
-我在两个不同的场景里尝试了两种设计：
-
-- **群组协作**：ForgeBot 用 Go 构建模块化运行时，为群组提供 AI 助手，前端使用 Vue。
-- **作品集问答**：portfolio-agent 用 TypeScript 把 Agent Loop 放在浏览器里运行，访客可以直接在 Vue 3 页面上提问，了解我的项目。
+为方便群组协作，我做了 ForgeBot。它的运行时用 Go 编写，按功能划分模块，前端用 Vue 开发。
 
 ### [ble-hr-viewer](https://github.com/frailty9/ble-hr-viewer) · Android 心率悬浮窗
 
